@@ -16,8 +16,8 @@ C:\Programs\Tesseract-OCR\tessdata
 edit config file .enc edit camera ip , id , pass
 then install  package_installation.bat
 
-5 paste office_models.zip on following path in administrator user
+5 paste "office_models" folder on following path in administrator user
 C:\Users\Administrator\.paddlex
 
-also paste office_models.zip on local user in following path
+also paste "office_models" on local user in following path
 exampleC:\Users\Lane 6
