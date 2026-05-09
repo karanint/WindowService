@@ -1,0 +1,23 @@
+ANPR INSTALLATION PROCESS
+lanei:8000/docs
+example: http://192.168.1.106:8000/docs
+
+installation process
+1. install python-3.10.0-amd64 setup
+must to fix their installing path C:\Python\Python310
+2. install VC_redist.x64 setup
+3. install tesseract-ocr-w64-setup-5.5.0.20241111 setup
+must to fix their installing path C:\Programs\Tesseract-OCR
+
+After installation Tesseract-OCR paste numberPlate.traineddata in the following path
+C:\Programs\Tesseract-OCR\tessdata
+
+4. open package-installer
+edit config file .enc edit camera ip
+then install  package_installation.bat
+
+5 paste office_models.zip on following path in administrator user
+C:\Users\Administrator\.paddlex
+
+also paste office_models.zip on local user in following path
+exampleC:\Users\Lane 6
