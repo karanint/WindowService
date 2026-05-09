@@ -13,7 +13,7 @@ After installation Tesseract-OCR paste numberPlate.traineddata in the following 
 C:\Programs\Tesseract-OCR\tessdata
 
 4. open package-installer
-edit config file .enc edit camera ip
+edit config file .enc edit camera ip , id , pass
 then install  package_installation.bat
 
 5 paste office_models.zip on following path in administrator user
